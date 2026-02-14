@@ -1,0 +1,17 @@
+[project]
+name = "max-eigenvalue-convex"
+version = "0.1.0"
+description = "Code accompanying my blog post on the convexity of the maximum eigenvalue of a real symmetric matrix."
+authors = [
+  {name = "Adam Heins", email = "mail@adamheins.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cvxpy>=1.8.1",
+    "numpy>=2.4.2",
+]
+
+# [build-system]
+# requires = ["hatchling"]
+# build-backend = "hatchling.build"
