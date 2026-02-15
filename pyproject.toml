@@ -1,7 +1,7 @@
 [project]
 name = "max-eigenvalue-convex"
 version = "0.1.0"
-description = "Code accompanying a blog post on the convexity of the maximum eigenvalue of a real symmetric matrix."
+description = "Code accompanying a blog post on the convexity of the function mapping a real symmetric matrix to its maximum eigenvalue."
 authors = [
   {name = "Adam Heins", email = "mail@adamheins.com"}
 ]
