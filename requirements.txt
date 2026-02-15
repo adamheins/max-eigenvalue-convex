@@ -1,0 +1,6 @@
+# there was a bug in the repo2docker tool used by binder that prevents parsing
+# pyproject.toml files <https://github.com/jupyterhub/repo2docker/issues/1498>
+# until a version of repo2docker with this fix merged is used by binder, we
+# have to specify dependencies in a plain old requirements.txt
+cvxpy>=1.8.1
+numpy>=2.4.2
